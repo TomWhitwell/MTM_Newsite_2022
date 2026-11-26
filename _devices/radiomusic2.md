@@ -82,15 +82,17 @@ actions:
 
 
 yt:
+
+- 
+  link: "PKGIDulkLag"
+  title: "Mylar Melodies: There's no sampler like Radio Music"
 - 
   link: "k-bY68FHgl4"
   title: "Mk2 Quick Start guide from Dots "
 - 
   link: "x6SwcnFTfQQ"
   title: "Molten Modular's build video and deep dive"
-- 
-  link: "DvNuW1ZYhxo"
-  title: "Wirebaby's build video first patch"
+
 - 
   link: "BWyyNX0D1H8"
   title: "Chris Carter's Rig Rundown"
