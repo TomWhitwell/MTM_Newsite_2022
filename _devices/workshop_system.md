@@ -104,7 +104,7 @@ docs:
       url: "https://vincentmaurer.de/patch-notes/"
       text: "Play a Workshop System in your browser."
     - label: "LIVE EVENTS: Join the next Thingking"
-      url: "https://www.eventbrite.co.uk/o/music-thing-modular-121463763996"
+      url: "https://musicthing.co.uk/events/"
       text: "Online workshops for Workshop System owners."
     - label: "Workshop Notes"
       url: "https://workshopsystem.substack.com/"
