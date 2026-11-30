@@ -61,6 +61,13 @@ us:
     url: "https://www.perfectcircuit.com/music-thing-modular"
     note: Assembled Workshop Systems and DIY kits instore and online.
 
+australia:
+  - name: Found Sound 
+    region: Australia
+    location: Melbourne
+    url: "https://foundsound.com.au/search?q=vendor%3A%22Music+Thing+Modular%22+&options%5Bprefix%5D=last"
+    note: Assembled and DIY kits
+
 ---
 
 <style>
@@ -255,6 +262,22 @@ us:
       {% endfor %}
     </div>
   </section>
+
+  <section class="buy-section">
+    <h2>Australia</h2>
+
+    <div class="dealer-list">
+      {% for dealer in page.australia %}
+      <a class="dealer-row" href="{{ dealer.url }}">
+        <span class="dealer-name">{{ dealer.name }}</span>
+        <span class="dealer-place">{{ dealer.location }}</span>
+        <span class="dealer-note">{{ dealer.note }}</span>
+        <span class="dealer-cta">Buy →</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
 
   <div class="buy-footer-note">
     <h2>Want to try one first?</h2>
